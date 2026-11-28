@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101d3b">
+<title>CampusOne | GGSIPU Student Portal Concept</title>
+<style>
+:root{--navy:#101d3b;--navy2:#17294f;--ink:#18243b;--muted:#778198;--line:#e8ebf2;--paper:#f5f7fb;--white:#fff;--blue:#526fe5;--pale:#edf1ff;--green:#16866a;--amber:#b77a19;--shadow:0 10px 30px rgba(24,36,59,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}.shell{min-height:100vh;display:grid;grid-template-columns:250px 1fr}.sidebar{background:var(--navy);color:#fff;padding:25px 17px;display:flex;flex-direction:column;gap:28px}.brand{display:flex;align-items:center;gap:11px;padding:0 9px}.brandmark{height:39px;width:39px;border-radius:12px;background:linear-gradient(135deg,#7890ff,#425bd0);display:grid;place-items:center;font-weight:800;font-size:17px}.brand strong{display:block;font-size:15px;letter-spacing:.2px}.brand small{color:#aeb9d4;font-size:10px;letter-spacing:1.2px;text-transform:uppercase}.navlabel{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#8492b3;padding:0 12px;margin:3px 0 8px}.nav{display:grid;gap:5px}.nav button{border:0;background:transparent;color:#bdc7dc;text-align:left;padding:11px 12px;border-radius:10px;display:flex;align-items:center;gap:12px;font-size:13px}.nav button:hover,.nav button.active{background:#26395f;color:#fff}.nav .ico{width:19px;text-align:center;font-size:16px}.sidebar-bottom{margin-top:auto;border-top:1px solid #2a3a5b;padding:17px 8px 0;color:#aeb9d4;font-size:11px}.prototype{display:inline-flex;align-items:center;gap:6px;color:#f4d28b;background:#4c3c24;padding:5px 8px;border-radius:20px;font-size:10px;margin-bottom:10px}.main{min-width:0}.topbar{height:76px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px;gap:20px}.crumb{color:var(--muted);font-size:12px}.crumb b{color:var(--ink);font-weight:650}.topright{display:flex;align-items:center;gap:16px}.search{background:#f5f6fa;border:1px solid #edf0f5;border-radius:10px;padding:9px 12px;width:220px;outline:none}.bell{border:1px solid var(--line);background:#fff;width:37px;height:37px;border-radius:11px}.avatar{width:36px;height:36px;border-radius:50%;background:#e6eaff;color:#425bd0;display:grid;place-items:center;font-weight:750}.content{max-width:1400px;margin:auto;padding:30px 34px 45px}.welcome{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:23px}.eyebrow{font-size:11px;color:var(--blue);text-transform:uppercase;letter-spacing:1.4px;font-weight:750}.welcome h1{font-size:27px;letter-spacing:-.8px;margin:5px 0 4px}.welcome p{color:var(--muted);margin:0}.schoolpick{background:#fff;border:1px solid var(--line);border-radius:11px;padding:10px 13px;color:#34415a;min-width:210px;box-shadow:var(--shadow)}.schoolpick label{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:1px;margin-bottom:3px}.schoolpick select{border:0;background:transparent;width:100%;outline:0;color:var(--ink);font-weight:650}.gridstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-bottom:18px}.stat,.panel{background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}.stat{padding:17px 18px}.stathead{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.staticon{height:32px;width:32px;display:grid;place-items:center;background:var(--pale);color:var(--blue);border-radius:10px;font-size:15px}.statvalue{font-size:25px;font-weight:760;letter-spacing:-.8px;margin:10px 0 1px}.statfoot{font-size:11px;color:var(--muted)}.good{color:var(--green);font-weight:650}.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(290px,.9fr);gap:17px}.panel{padding:19px;margin-bottom:17px}.panelhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.panelhead h2{font-size:15px;margin:0;letter-spacing:-.2px}.panelhead a,.linkbtn{font-size:11px;color:var(--blue);text-decoration:none;font-weight:700;background:none;border:0}.daytag{font-size:10px;color:#7a8498;background:#f3f5f9;padding:5px 8px;border-radius:20px}.classrow{display:grid;grid-template-columns:55px 4px 1fr auto;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #f0f2f6}.classrow:last-child{border:0;padding-bottom:1px}.time{font-size:11px;color:var(--muted);font-weight:650}.bar{height:39px;border-radius:5px;background:#8094f3}.bar.green{background:#65b99e}.bar.orange{background:#e5b45e}.classinfo strong{display:block;font-size:12px}.classinfo small{color:var(--muted);font-size:10px}.room{font-size:10px;color:#69758b;background:#f5f6f9;padding:5px 8px;border-radius:7px}.notice{display:flex;gap:11px;padding:12px 0;border-bottom:1px solid #f0f2f6}.notice:last-child{border:0;padding-bottom:0}.noticeicon{width:34px;height:34px;border-radius:10px;background:#fff4e4;color:#bd801f;display:grid;place-items:center;flex:none}.notice:nth-child(3) .noticeicon{background:#eaf7f1;color:#16866a}.notice:nth-child(4) .noticeicon{background:#eef1ff;color:#526fe5}.notice strong{display:block;font-size:12px;margin-bottom:2px}.notice p{margin:0;color:var(--muted);font-size:10px}.notice time{display:block;color:#9aa2b2;font-size:10px;margin-top:4px}.quickgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.quick{border:1px solid var(--line);border-radius:11px;padding:13px 8px;text-align:center;background:#fff;color:var(--ink)}.quick:hover{border-color:#aebaff;background:#fafbff}.quick span{display:block;font-size:19px;margin-bottom:5px}.quick b{font-size:10px}.progressline{height:7px;background:#edf0f6;border-radius:9px;overflow:hidden;margin:12px 0 7px}.progressline i{display:block;height:100%;width:86%;background:linear-gradient(90deg,#536fe5,#8296ff);border-radius:9px}.attendancefoot{display:flex;justify-content:space-between;font-size:10px;color:var(--muted)}.demo-note{margin-top:8px;color:#8a93a5;font-size:10px}.toast{position:fixed;bottom:22px;right:22px;background:#17294f;color:#fff;padding:12px 16px;border-radius:10px;box-shadow:var(--shadow);font-size:12px;opacity:0;transform:translateY(8px);transition:.2s;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}.mobilemenu{display:none}
+@media(max-width:1000px){.shell{grid-template-columns:215px 1fr}.gridstats{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}.topbar{padding:0 22px}.content{padding:25px 22px}}
+@media(max-width:680px){.shell{display:block}.sidebar{display:none}.topbar{height:62px;padding:0 16px}.mobilemenu{display:block;border:0;background:#f1f3f9;border-radius:9px;padding:8px 10px}.search{display:none}.crumb{flex:1}.topright{gap:9px}.content{padding:22px 15px}.welcome{display:block}.schoolpick{margin-top:15px;width:100%}.welcome h1{font-size:23px}.gridstats{gap:9px}.stat{padding:13px}.statvalue{font-size:22px}.layout{display:block}.panel{padding:15px}.classrow{grid-template-columns:48px 4px 1fr}.room{display:none}.quickgrid{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand"><div class="brandmark">C</div><div><strong>CampusOne</strong><small>GGSIPU portal concept</small></div></div>
+  <div><div class="navlabel">Workspace</div><nav class="nav" aria-label="Main navigation">
+    <button class="active" data-page="Dashboard"><span class="ico">▦</span>Dashboard</button>
+    <button data-page="My timetable"><span class="ico">◷</span>My timetable</button>
+    <button data-page="Attendance"><span class="ico">▤</span>Attendance</button>
+    <button data-page="Study materials"><span class="ico">▣</span>Study materials</button>
+    <button data-page="Assignments"><span class="ico">✎</span>Assignments</button>
+    <button data-page="Examinations"><span class="ico">▧</span>Examinations</button>
+  </nav></div>
+  <div><div class="navlabel">Campus</div><nav class="nav">
+    <button data-page="Announcements"><span class="ico">◉</span>Announcements</button>
+    <button data-page="Events & societies"><span class="ico">✧</span>Events & societies</button>
+    <button data-page="Help & requests"><span class="ico">♡</span>Help & requests</button>
+  </nav></div>
+  <div class="sidebar-bottom"><div class="prototype">● CONCEPT PREVIEW</div><div>Independent student portal concept</div><div style="margin-top:5px">Not an official GGSIPU service.</div></div>
+</aside>
+<main class="main">
+<header class="topbar">
+  <button class="mobilemenu" id="menuBtn" aria-label="Show navigation">☰</button>
+  <div class="crumb">CampusOne <span style="color:#c4cad5">/</span> <b id="crumbPage">Dashboard</b></div>
+  <div class="topright"><input class="search" id="search" placeholder="Search portal..." aria-label="Search portal"><button class="bell" id="bell" aria-label="Notifications">♧</button><div class="avatar" title="Demo student">DS</div></div>
+</header>
+<div class="content">
+  <section class="welcome">
+    <div><div class="eyebrow">Saturday · Student workspace</div><h1>Good evening, Student <span aria-hidden="true">✦</span></h1><p>Your university life, organised in one place.</p></div>
+    <div class="schoolpick"><label for="school">Your school</label><select id="school"><option>Choose a school (demo)</option><option>University School of Humanities & Social Sciences</option><option>University School of Information, Communication & Technology</option><option>University School of Management Studies</option><option>University School of Law & Legal Studies</option><option>Other University School</option></select></div>
+  </section>
+  <section class="gridstats" aria-label="Academic overview">
+    <article class="stat"><div class="stathead">Attendance <span class="staticon">◷</span></div><div class="statvalue">86%</div><div class="statfoot"><span class="good">On track</span> · Demo figure</div></article>
+    <article class="stat"><div class="stathead">Current semester <span class="staticon">▤</span></div><div class="statvalue">Semester IV</div><div class="statfoot">Programme details are sample data</div></article>
+    <article class="stat"><div class="stathead">Pending assignments <span class="staticon">✎</span></div><div class="statvalue">03</div><div class="statfoot">Across your enrolled courses</div></article>
+    <article class="stat"><div class="stathead">Next examination <span class="staticon">▧</span></div><div class="statvalue">12 days</div><div class="statfoot">Illustrative countdown</div></article>
+  </section>
+  <section class="layout">
+    <div>
+      <article class="panel">
+        <div class="panelhead"><h2>Today's timetable</h2><span class="daytag">Sample schedule</span></div>
+        <div class="classrow"><div class="time">09:00<br>10:00</div><div class="bar"></div><div class="classinfo"><strong>Core Course · Lecture</strong><small>Classroom session · Faculty details</small></div><span class="room">Room 204</span></div>
+        <div class="classrow"><div class="time">10:15<br>11:15</div><div class="bar green"></div><div class="classinfo"><strong>Elective · Seminar</strong><small>Discussion and presentations</small></div><span class="room">Seminar Hall</span></div>
+        <div class="classrow"><div class="time">12:00<br>13:00</div><div class="bar orange"></div><div class="classinfo"><strong>Skill Enhancement Course</strong><small>Practical / tutorial</small></div><span class="room">Lab 02</span></div>
+      </article>
+      <article class="panel">
+        <div class="panelhead"><h2>Quick access</h2><span class="daytag">Student services</span></div>
+        <div class="quickgrid">
+          <button class="quick" data-page="My timetable"><span>◷</span><b>Timetable</b></button>
+          <button class="quick" data-page="Attendance"><span>▤</span><b>Attendance</b></button>
+          <button class="quick" data-page="Study materials"><span>▣</span><b>Materials</b></button>
+          <button class="quick" data-page="Assignments"><span>✎</span><b>Assignments</b></button>
+          <button class="quick" data-page="Examinations"><span>▧</span><b>Exams</b></button>
+          <button class="quick" data-page="Help & requests"><span>♡</span><b>Help desk</b></button>
+        </div>
+      </article>
+    </div>
+    <div>
+      <article class="panel">
+        <div class="panelhead"><h2>Attendance snapshot</h2><button class="linkbtn" data-page="Attendance">Details →</button></div>
+        <div style="display:flex;align-items:baseline;gap:8px"><strong style="font-size:29px;letter-spacing:-1px">86%</strong><span class="good" style="font-size:11px">Sample status</span></div>
+        <div class="progressline"><i></i></div>
+        <div class="attendancefoot"><span>Present: 43 classes</span><span>Total: 50</span></div>
+        <p class="demo-note">Illustrative figures only. Live attendance requires an authorised university data connection.</p>
+      </article>
+      <article class="panel">
+        <div class="panelhead"><h2>University updates</h2><button class="linkbtn" data-page="Announcements">All updates →</button></div>
+        <div class="notice"><div class="noticeicon">◷</div><div><strong>Examination notice</strong><p>View examination-related updates and schedules in one place.</p><time>Sample announcement</time></div></div>
+        <div class="notice"><div class="noticeicon">✧</div><div><strong>Campus events</strong><p>Discover workshops, talks and student activities.</p><time>Sample announcement</time></div></div>
+        <div class="notice"><div class="noticeicon">▣</div><div><strong>Academic resources</strong><p>Course materials and academic resources will appear here.</p><time>Sample announcement</time></div></div>
+      </article>
+    </div>
+  </section>
+  <p class="demo-note" style="text-align:center;margin-top:4px">CampusOne is an independent concept prototype. School names, schedule, attendance and notices shown here are illustrative, not official university data.</p>
+</div>
+</main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const toast=document.getElementById('toast');let toastTimer;
+function notify(message){toast.textContent=message;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),2400)}
+function activate(page){document.getElementById('crumbPage').textContent=page;document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));if(page!=='Dashboard')notify(page+' section selected — prototype preview');}
+document.querySelectorAll('[data-page]').forEach(el=>el.addEventListener('click',()=>activate(el.dataset.page)));
+document.getElementById('school').addEventListener('change',e=>{if(e.target.selectedIndex>0)notify('School selected: '+e.target.value+' (sample profile)')});
+document.getElementById('bell').addEventListener('click',()=>notify('You are all caught up in this demo.'));
+document.getElementById('menuBtn').addEventListener('click',()=>notify('Open the full navigation on a larger screen in this preview.'));
+document.getElementById('search').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.value.trim())notify('Search preview: '+e.target.value.trim())});
+</script>
+</body>
+</html>
